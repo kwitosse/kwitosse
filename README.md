@@ -27,7 +27,7 @@ const konstantin = {
 ### 🧰 &nbsp;Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,py,react,nodejs,nextjs,tailwind,docker,aws,azure,gcp,pytorch,postgres,neo4j,git,linux,latex&perline=8" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=ts,py,react,nodejs,nextjs,tailwind,docker,aws,azure,gcp,pytorch,postgres,git,linux,latex&perline=8" alt="Tech stack">
 </p>
 
 ### 📈 &nbsp;Activity
