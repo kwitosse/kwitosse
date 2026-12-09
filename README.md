@@ -10,10 +10,10 @@
 ```ts
 const konstantin = {
   role:     "Software & AI Engineer",
-  focus:    ["LLMs & agents", "knowledge distillation", "graph visualization", "data pipelines"],
-  shipping: "interactive graph tooling in TypeScript",
-  stack:    { daily: ["TypeScript", "Python", "React"], also: ["Docker", "Cloud", "LaTeX"] },
-  offline:  ["football ⚽", "trains & travel 🚆", "side projects at 2am"],
+  focus:    ["LLMs & agents", "graph viz", "data pipelines"],
+  shipping: "interactive graph tooling",
+  daily:    ["TypeScript", "Python", "React"],
+  offline:  ["football ⚽", "travel 🚆", "2am side projects"],
 };
 ```
 
