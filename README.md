@@ -7,25 +7,35 @@
 
 <br>
 
-I work on **agentic engineering**: how software gets built when coding agents do most of the typing.
-That means specs, skills, guardrails, evals and review loops, so agents ship work a team can trust.
-I also build products on top of **LLMs and graphs**, from agentic data extraction to platforms for exploring large networks.
+I work on **agentic engineering**. I rarely type code myself anymore: I run a fleet of coding agents, give them direction, and decide what ships.
+With that fleet I build products on top of **LLMs and graphs**, from agentic data extraction to platforms for exploring large networks.
 
 <br>
 
-## ⚡ How I build
+## 🛰️ How I actually work
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-  <img alt="An agent session: load context, plan, edit, test, review with subagents, then hand a PR to a human for review." src="assets/agent-light.svg" width="100%">
+  <img alt="Orchestrator view: six agent sessions in parallel. Two running, one asking me questions, one waiting for my approval, two done and archived." src="assets/agent-light.svg" width="100%">
 </picture>
 
-| | |
-|---|---|
-| 📝 **Spec first** | An agent is only as good as its brief. Clear intent, written down. |
-| 🔁 **Tight loops** | Plan → edit → test → review. Every step can be checked, and none of it is magic. |
-| 🛡️ **Guardrails over trust** | Hooks, permissions, evals and reviewer subagents catch what the first pass misses. |
-| 🧑‍✈️ **Humans own outcomes** | Agents ship pull requests. I make the decisions. |
+- 🎛️ **Orchestrate, don't type.** Several sessions run in parallel, each in its own fresh worktree. I steer, review and decide.
+- 🗣️ **Talk, don't write tickets.** I describe what I want in plain language. When something is unclear, the agent grills me with questions rather than guessing.
+- 🔓 **Autonomous while reversible.** Agents act on their own as long as a step can be undone. Merges, paid model runs, budgets and anything outward-facing wait for my explicit OK.
+- 🔬 **Proof in the real environment.** Done means seen working: in the real browser, the simulator, or the actual target system via computer use. Green tests alone don't count.
+- 🧩 **Everything repeatable becomes a skill.** Slides in the corporate template, timesheets, story points, VPN reconnects, local demos and test runs are all one sentence away.
+- 🧠 **Memory, handoffs, clean desk.** Agents keep notes on what they learn and hand over context between tools. Finished sessions and worktrees get archived, so nothing lies around.
+
+<br>
+
+## 📊 2026 in numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kpis-dark.svg">
+  <img alt="2026 in numbers: 7,142 commits, 915 merged MRs and PRs, over 1,500 agent sessions, 2.9 hours median MR time. Merged MRs at work per month grew from 7 in January to 145 in November." src="assets/kpis-light.svg" width="100%">
+</picture>
+
+<sub>As of December 9, 2026. Work numbers come from the company GitLab and side-project numbers from GitHub. Agent sessions are counted across Claude Code and Codex. December is still running.</sub>
 
 <br>
 
@@ -63,7 +73,8 @@ My weekend playground for trying ideas before they're ready for prime time:
   <img src="https://img.shields.io/badge/Codex-191919?style=for-the-badge&logoColor=white" alt="Codex">
   <img src="https://img.shields.io/badge/Cursor-191919?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
   <img src="https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
-  <img src="https://img.shields.io/badge/Skills_%26_Subagents-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Skills and subagents">
+  <img src="https://img.shields.io/badge/60_custom_skills-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="60 custom skills">
+  <img src="https://img.shields.io/badge/Computer_Use-191919?style=for-the-badge&logoColor=white" alt="Computer use">
 </p>
 
 **Stack**
@@ -80,5 +91,3 @@ My weekend playground for trying ideas before they're ready for prime time:
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kwitosse/kwitosse/output/snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/kwitosse/kwitosse/output/snake.svg" width="100%">
 </picture>
-
-<sub>Most commits happen in private repositories. The snake eats those too. 🐍</sub>

@@ -123,6 +123,6 @@
 <text x="56" y="206" class="s2 in" style="animation-delay:.75s">LLMs · graph platforms · developer tooling</text>
 <g class="in" style="animation-delay:.95s">
 <rect class="chip" x="56" y="232" width="118" height="28" rx="14"/><circle cx="74" cy="246" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="85" y="250.5" class="ct">agents online</text>
-<rect class="chip" x="184" y="232" width="152" height="28" rx="14"/><text x="200" y="250.5" class="ct">spec → loop → ship</text>
-<rect class="chip" x="346" y="232" width="150" height="28" rx="14"/><text x="362" y="250.5" class="ct">humans own outcomes</text>
+<rect class="chip" x="184" y="232" width="176" height="28" rx="14"/><text x="200" y="250.5" class="ct">6 sessions in parallel</text>
+<rect class="chip" x="370" y="232" width="150" height="28" rx="14"/><text x="386" y="250.5" class="ct">humans own outcomes</text>
 </g></g></svg>
